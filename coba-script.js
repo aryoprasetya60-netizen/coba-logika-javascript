@@ -143,3 +143,40 @@ function FrekuensiKarakter(n){
 console.log("Jawaban Soal 4 : ")
 console.log(FrekuensiKarakter("programming"));
 
+//Soal 5
+function Palindrome(n){
+    for(let i=0;i<n.length/2;i++){
+        if(n[i]!==n[n.length-1-i]){
+            return false;
+        }
+    }
+    return true;
+}
+console.log("Jawaban Soal 5 : "+Palindrome("kasur rusak"));
+
+//tes soal nomor 5 dengan cara mengabaikan spasi
+function PalindromeCoba(str){
+    let i = 0;
+    let j = str.length - 1;
+
+    while (i < j) {
+
+        while (str[i] === " ") {
+            i++;
+        }
+
+        while (str[j] === " ") {
+            j--;
+        }
+
+        if (str[i] !== str[j]) {
+            return false;
+        }
+
+        i++;
+        j--;
+    }
+
+    return true;
+}
+console.log("Jawaban Soal 5 mengabaikan spasi : "+PalindromeCoba("kasur rusak"));
