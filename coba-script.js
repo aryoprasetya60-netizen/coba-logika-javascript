@@ -200,3 +200,20 @@ function secondLargest(arr){
     }
 }
 console.log("Jawaban Soal 6 : "+secondLargest([12,5,9,20,20,17]));
+
+//tes soal nomor 7
+function rotateArray(arr, k){
+    if(arr.length===0){
+        return "array kosong";
+    }
+    else if(k > arr.length){
+        k %= arr.length;
+    }
+        while(k>0){
+            let pop = arr.pop();
+            arr.unshift(pop);
+            k--;
+        }
+        return arr;
+}
+console.log("Jawaban Soal 7 : "+rotateArray([12,5,9,20,17], 3));
