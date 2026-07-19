@@ -180,3 +180,23 @@ function PalindromeCoba(str){
     return true;
 }
 console.log("Jawaban Soal 5 mengabaikan spasi : "+PalindromeCoba("kasur rusak"));
+
+//tes soal nomor 6
+function secondLargest(arr){
+    let max = arr[0];
+    let secMax = arr[0];
+    for(let i=0;i<arr.length;i++){
+        if(arr[i]>max){
+            secMax = max;
+            max = arr[i];
+        } else if(arr[i]<max && arr[i]>secMax){
+            secMax = arr[i];
+        }
+    }
+    if(arr.length<2){
+        return "tidak ada angka terbesar kedua";
+    } else {
+    return secMax;
+    }
+}
+console.log("Jawaban Soal 6 : "+secondLargest([12,5,9,20,20,17]));
