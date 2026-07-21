@@ -217,3 +217,30 @@ function rotateArray(arr, k){
         return arr;
 }
 console.log("Jawaban Soal 7 : "+rotateArray([12,5,9,20,17], 3));
+
+//tes soal nomor 8
+function intersection(arr1, arr2){
+    if(arr1.length===0 || arr2.length===0){
+        return [];
+    }
+    const interSec = new Array;
+    for(let i=0;i<arr1.length;i++){
+        let ditemukan = false;
+        for(let a=0;a<interSec.length;a++){
+            if(arr1[i] === interSec[a]){
+                ditemukan = true;
+                break;
+            }
+        }
+        if(!ditemukan){
+            for(let j=0;j<arr2.length;j++){
+                if(arr1[i]===arr2[j]){
+                    interSec.push(arr1[i]);
+                    break;
+                }
+            }
+        }
+    }
+    return interSec;
+}
+console.log("Jawaban Soal 8 : "+ intersection([1, 2, 2, 3], [2, 2, 3]));
